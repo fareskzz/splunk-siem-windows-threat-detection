@@ -116,6 +116,17 @@ The report also models Windows Filtering Platform events **5156** and **5157** a
 
 The reusable SPL examples from the lab are available in [`Detection_Rules/SPL_queries.md`](Detection_Rules/SPL_queries.md).
 
+## Detection Engineering Roadmap
+
+The next natural extension of this lab is to turn the investigated events into reusable SOC detections, including:
+
+- Failed-logon and brute-force detection
+- Privilege-escalation monitoring
+- Abnormal local-group enumeration detection
+- Reconnaissance / port-scan detection using Windows Filtering Platform telemetry
+- Account lockout monitoring
+- Security dashboards for analyst triage
+
 ## Security Recommendations
 
 The assessment recommends:
